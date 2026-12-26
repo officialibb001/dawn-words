@@ -1,0 +1,10 @@
+export const GAME_NAME = "Dawn Words";
+export const TAGLINE = "Put the words back in order before the tutorial starts.";
+export const PLACE = "Tutorial group · Word drill";
+export const HOW = ["Tap the sticky notes in order, or type the word on your keyboard.","Check when the row is full. You can undo with Backspace or the Undo button.","Six words get progressively longer. A perfect word scores more than partial credit."];
+export const SUBJECT = "Tutorial circle";
+export const SUBJECT_LABEL = "Study group";
+export const GAME_ID: string = "word-scramble";
+export const LEVELS = false;
+export const PAUSE_TITLE = "Paused";
+export const POWER_UPS = [];
